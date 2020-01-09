@@ -1,4 +1,4 @@
-## How to Add a new car?
+## How To Add A New Car?
 When you try to add a new car there are some fields that need to be refilled and some fields you can refill them anytime you have the information.
 
 ### Here is the UI for adding a new car(s).
