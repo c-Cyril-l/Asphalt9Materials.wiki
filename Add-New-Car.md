@@ -19,6 +19,11 @@ When you try to add a new car there are some fields that need to be refilled and
 > Must be written like :  "Update Version - Date Of Release" - "Update 10 - 3/2020".
 - Car Stars
 > This Field should be refilled like rating, rate the car stars as how much the car has.
+- Car Image
+> There is a button with "+" symbol that lets you choose the car image from you PC.
+
+### Note On **Image** 
+For the car image I recommend you to download the car image for the car you're adding from the <a href="Asphalt9.Info" TextDecorations="None">Asphalt9.Info</a> website
 
 The Fields above must be refilled when you try to add a new car, it means you can not add a new car without having information above.
 
