@@ -1,4 +1,4 @@
-## How to Update A Car?
+## How To Update A Car?
 When you try to update a car there are some fields that need to be refilled and some fields you can update them anytime you have the information.
 
 ### Here is the UI for updating a car.
@@ -19,6 +19,11 @@ When you try to update a car there are some fields that need to be refilled and 
 > Must be written like :  "Update Version - Date Of Release" - "Update 10 - 3/2020".
 - Car Stars
 > This Field should be refilled like rating, rate the car stars as how much the car has.
+- Car Image
+> There is a button with "+" symbol that lets you choose the car image from you PC.
+
+### Note On **Image** 
+For the car image I recommend you to download the car image for the car you're adding from the <a href="https://Asphalt9.Info" TextDecorations="None">Asphalt9.Info</a> website
 
 When you try to update a car you can not leave these fields empty, otherwise you can not update the car.
 
